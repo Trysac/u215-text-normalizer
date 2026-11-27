@@ -4,8 +4,10 @@ Normalize text for indexing with an explicit, ordered rule set.
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-text-normalizer
+pip install "git+https://github.com/Trysac/u215-text-normalizer"
 ```
 
 ## Usage
